@@ -1,0 +1,10 @@
+n=int(input())
+s=input()
+d={}
+for i in range(n-1):
+    S=s[i:i+2]
+    if S in d:
+        d[S]+=1
+    else:
+        d[S]=1
+print(max(d,key=d.get))
