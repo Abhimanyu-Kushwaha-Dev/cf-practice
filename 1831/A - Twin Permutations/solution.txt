@@ -1,0 +1,6 @@
+for i in range(int(input())):
+    n=int(input())
+    lst=list(map(int,input().split()))
+    for i in lst:
+        print(n-i+1,end=" ")
+    print()
