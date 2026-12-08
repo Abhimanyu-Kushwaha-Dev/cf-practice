@@ -1,0 +1,11 @@
+for i in range(int(input())):
+    n=int(input())
+    a=list(map(int, input().split()))
+    c=a.count(-1)
+    ans=0
+    while c > n - c:
+        c-=1
+        ans+=1
+    if c%2!=0:
+        ans+=1
+    print(ans)
