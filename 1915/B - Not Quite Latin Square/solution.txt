@@ -1,0 +1,9 @@
+t=int(input())
+for i in range(t):
+    lst=[]
+    for i in range(3):
+        lst.append(input())
+    for ch in lst:
+        if '?' in ch:
+            print(({'A','B','C'}-set(ch)).pop())
+            break
