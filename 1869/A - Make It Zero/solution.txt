@@ -1,0 +1,23 @@
+for i in range(int(input())):
+    n=int(input())
+    lst=list(map(int,input().split()))
+    if lst==[0]*n:
+        print(0)
+        continue
+    ans=0
+    for i in lst:
+        ans^=i
+    if ans==0:
+        print(1)
+        print(1,n)
+        continue
+    if not n&1:
+        print(2)
+        print(1,n)
+        print(1,n)
+        continue
+    print(4)
+    print(1,n-1)
+    print(1,n-1)
+    print(2,n)
+    print(2,n)
