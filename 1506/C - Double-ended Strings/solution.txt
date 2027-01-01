@@ -1,0 +1,12 @@
+for i in range(int(input())):
+    a=input()
+    b=input()
+    ans=""
+    for i in range(len(a)):
+        for j in range(len(b)):
+            k=0
+            while (i+k<len(a) and j+k<len(b) and a[i+k]==b[j+k]):
+                k+=1
+            if k>len(ans):
+                ans=a[i:i+k]
+    print(len(a)+len(b)-2*len(ans))
