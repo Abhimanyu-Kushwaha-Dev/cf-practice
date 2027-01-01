@@ -3,7 +3,7 @@ for i in range(int(input())):
     if not n&1:
         print(n//2,n//2)
     else:
-        for i in range(3,int(n**0.5)+1):
+        for i in range(3,int(n**0.5)+1,2):
             if n%i==0:
                 print(n//i,n-(n//i))
                 break
